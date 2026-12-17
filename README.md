@@ -53,9 +53,9 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 ## Primers
 | Primer | Chapters | Status |
 |---|---|---|
-| [Perturbation budgets and Lp norms](primers/perturbation-budgets-and-lp-norms.md) | 4 | 🔲 Planned |
-| [FGSM, PGD and min-max optimization](primers/fgsm-pgd-and-min-max.md) | 2, 5 | 🔲 Planned |
-| [Formal verification, IBP and randomized smoothing](primers/formal-verification-ibp-randomized-smoothing.md) | 9 | 🔲 Planned |
+| [Perturbation budgets and Lp norms](primers/perturbation-budgets-and-lp-norms.md) | 4 | 🟡 Draft |
+| [FGSM, PGD and min-max optimization](primers/fgsm-pgd-and-min-max.md) | 2, 5 | 🟡 Draft |
+| [Formal verification, IBP and randomized smoothing](primers/formal-verification-ibp-randomized-smoothing.md) | 9 | 🟡 Draft |
 
 ## Resources
 - [Tools list](resources/tools.md) — Appendix A, Chapters 6 and 8
@@ -72,4 +72,4 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 Open an issue using the templates in `.github/ISSUE_TEMPLATE/`. Please report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
-Text, templates and checklists: CC BY 4.0. Code: MIT. See [LICENSE](LICENSE).
+Text, templates, checklists and primers: CC BY 4.0 ([LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt)). Code in `labs/`: MIT ([LICENSE-MIT.txt](LICENSE-MIT.txt)). Overview: [LICENSE](LICENSE).
