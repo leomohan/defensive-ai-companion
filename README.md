@@ -11,7 +11,7 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 | I want to… | Go to |
 |---|---|
 | Apply the book at work (no coding) | [`templates/`](templates/) |
-| See attacks and defenses in action | [`labs/`](labs/) — start with Lab 01 or 04 |
+| See attacks and defenses in action | [`labs/`](labs/) — start with Lab 01 |
 | Understand the maths behind a chapter | [`primers/`](primers/) |
 | Find tools mentioned in the book | [`resources/tools.md`](resources/tools.md) |
 | Find resources for one chapter | [`chapters/`](chapters/) |
@@ -19,10 +19,11 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 ## Labs
 | Lab | Chapters | Level | Status |
 |---|---|---|---|
-| [Evasion on a simple classifier](labs/01-evasion-basics/) | 2 | Beginner | 🔲 Planned |
+| [Evasion on a simple classifier](labs/01-evasion-basics/) | 2 | Beginner | ✅ Ready |
 | [Data poisoning](labs/02-data-poisoning/) | 2, 6 | Beginner | 🔲 Planned |
-| [Adversarial training](labs/03-adversarial-training/) | 5 | Intermediate | 🔲 Planned |
-| [Prompt injection and layered defenses](labs/04-prompt-injection-layered-defenses/) | 2, 6 | Beginner | 🔲 Planned |
+| [Adversarial training](labs/03-adversarial-training/) | 5 | Intermediate | ✅ Ready |
+| [Feature squeezing](labs/04-feature-squeezing/) | 6 | Intermediate | ✅ Ready |
+| [Prompt injection and layered defenses](labs/07-prompt-injection-layered-defenses/) | 2, 6 | Beginner | 🔲 Planned |
 | [Automated LLM scanning](labs/05-automated-llm-scanning/) | 8 | Intermediate | 🔲 Planned |
 | [Certified robustness](labs/06-certified-robustness/) | 9 | Advanced | 🔲 Planned |
 
@@ -63,6 +64,11 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 - [Framework mappings](resources/framework-mappings.md) — Appendix B (NIST AI 100-2, OWASP LLM & Agentic Top 10, MITRE ATLAS)
 - [Reading list](resources/reading-list.md) — Chapter 12
 
+## Running the code
+1. Set up Python: [environment/README.md](environment/README.md)
+2. Start with [labs/01-evasion-basics](labs/01-evasion-basics/) using `--quick`
+3. First-edition readers: see [CODE-ERRATA.md](CODE-ERRATA.md) for what changed
+
 ## Repository conventions
 - **Templates** are Markdown first, so they render on GitHub and can be copied into Word, Confluence or a ticketing tool. Editable `.docx`/`.xlsx` versions sit beside them where useful.
 - **Labs** run in a browser notebook (no installation) or a container. Each lab has a `README.md` with goals, steps, expected results and a "what this means for defenders" section that ties back to the book.
@@ -72,4 +78,4 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 Open an issue using the templates in `.github/ISSUE_TEMPLATE/`. Please report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
-Text, templates, checklists and primers: CC BY 4.0 ([LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt)). Code in `labs/`: MIT ([LICENSE-MIT.txt](LICENSE-MIT.txt)). Overview: [LICENSE](LICENSE).
+Released under the MIT License. See [LICENSE](LICENSE).

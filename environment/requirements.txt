@@ -1,0 +1,21 @@
+# Defensive AI companion labs - PyTorch environment (Python 3.10-3.12)
+# Install PyTorch first if you need a specific CUDA build: https://pytorch.org/get-started/locally/
+torch>=2.2
+torchvision>=0.17
+numpy
+scipy
+matplotlib
+scikit-learn
+pandas
+tqdm
+jupyterlab
+
+# Adversarial ML libraries
+adversarial-robustness-toolbox>=1.17
+foolbox>=3.3
+torchattacks>=3.5
+# textattack is optional and pulls in many dependencies; install separately if needed:
+#   pip install textattack
+
+# NOT included: cleverhans. It is effectively unmaintained and conflicts with
+# current TensorFlow/PyTorch releases. ART and Foolbox cover the same attacks.

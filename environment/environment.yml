@@ -1,0 +1,11 @@
+name: defensive-ai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
+# Note: PyTorch stopped publishing official conda packages (the pytorch channel) in 2024.
+# Install PyTorch with pip; for a specific CUDA version use the command from
+# https://pytorch.org/get-started/locally/ before running: conda env create -f environment.yml

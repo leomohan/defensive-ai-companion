@@ -1,0 +1,5 @@
+# Optional SEPARATE environment for labs/01-evasion-basics/fgsm_tensorflow.py
+# Do not install TensorFlow and PyTorch GPU builds in the same environment unless you need to.
+tensorflow>=2.15        # since TF 2.1 the 'tensorflow' package includes GPU support;
+                        # 'tensorflow-gpu' is discontinued and must NOT be installed
+numpy
