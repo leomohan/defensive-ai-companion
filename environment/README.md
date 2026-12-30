@@ -39,4 +39,4 @@ pip install -r environment/requirements-tensorflow.txt
 ```
 
 ## Why no CleverHans?
-The original edition of the book recommended it. It is now effectively unmaintained and conflicts with current frameworks; ART and Foolbox provide the same attacks.
+An early draft of the book recommended it. It is now effectively unmaintained and conflicts with current frameworks; ART and Foolbox provide the same attacks.

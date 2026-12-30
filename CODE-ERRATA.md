@@ -1,7 +1,7 @@
-# Code errata: first edition → companion repository
-The first edition printed code in Appendices A, C and E. That code has moved here and been corrected. If you have the first edition, use these versions.
+# Code corrections: draft manuscript → companion repository
+An early draft of the book included code in Appendices A, C and E. The published first edition contains no code: it all lives in this repository, with the corrections below.
 
-| # | Where (1st ed.) | Problem | Fix |
+| # | Where (draft) | Problem | Fix |
 |---|---|---|---|
 | 1 | App. E, Case 1 `evaluate_model` | Attacks generated inside `torch.no_grad()`, so gradients are unavailable and evaluation is wrong or fails | Attack runs outside `no_grad` (`labs/common/dai_common.py`) |
 | 2 | App. E, Case 1 | PGD `alpha=2/255`, `steps=10` can move each pixel only ~0.08, far below `eps=0.3`: a weak attack that overstates robustness | `alpha=0.01`, 40 steps (Madry et al. convention) |

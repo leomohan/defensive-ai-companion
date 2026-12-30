@@ -59,7 +59,7 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 | [Formal verification, IBP and randomized smoothing](primers/formal-verification-ibp-randomized-smoothing.md) | 9 | 🟡 Draft |
 
 ## Resources
-- [Tools list](resources/tools.md) — Appendix A, Chapters 6 and 8
+- [Tools list](resources/tools.md) — Appendix A, Chapters 2 and 5–9
 - [Case study sources](resources/case-studies.md) — Appendix E
 - [Framework mappings](resources/framework-mappings.md) — Appendix B (NIST AI 100-2, OWASP LLM & Agentic Top 10, MITRE ATLAS)
 - [Reading list](resources/reading-list.md) — Chapter 12
@@ -67,7 +67,7 @@ The book contains no code. Everything hands-on lives here. **You can read the wh
 ## Running the code
 1. Set up Python: [environment/README.md](environment/README.md)
 2. Start with [labs/01-evasion-basics](labs/01-evasion-basics/) using `--quick`
-3. First-edition readers: see [CODE-ERRATA.md](CODE-ERRATA.md) for what changed
+3. Curious how the code evolved? See [CODE-ERRATA.md](CODE-ERRATA.md) for corrections made since the draft manuscript
 
 ## Repository conventions
 - **Templates** are Markdown first, so they render on GitHub and can be copied into Word, Confluence or a ticketing tool. Editable `.docx`/`.xlsx` versions sit beside them where useful.
